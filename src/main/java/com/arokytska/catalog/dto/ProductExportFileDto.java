@@ -12,4 +12,8 @@ public record ProductExportFileDto(
         @PastOrPresent
         Instant exportDate,
         List<ProductDto> products) {
+
+        public ProductExportFileDto {
+                products = products == null ? List.of() : products;
+        }
 }

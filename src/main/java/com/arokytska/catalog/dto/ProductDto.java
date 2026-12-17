@@ -28,4 +28,8 @@ public record ProductDto(
         List<String> categories,
         @URL
         String imageUrl) {
+
+        public ProductDto {
+                categories = categories == null ? List.of() : categories;
+        }
 }
