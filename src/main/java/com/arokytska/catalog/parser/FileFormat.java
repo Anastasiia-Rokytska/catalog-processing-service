@@ -1,19 +1,20 @@
 package com.arokytska.catalog.parser;
 
 public enum FileFormat {
-    CSV("csv"),
-    JSON("json");
+    JSON("json"),
+    CSV("csv");
+
     private final String extension;
 
     FileFormat(String extension) {
         this.extension = extension;
     }
 
-    String extension() {
+    public String extension() {
         return extension;
     }
 
-    boolean matches(String extension) {
+    public boolean matches(String extension) {
         return this.extension.equalsIgnoreCase(extension);
     }
 }
